@@ -22,7 +22,7 @@ let package = Package(
     .package(url: "https://github.com/pointfreeco/swift-concurrency-extras", from: "1.3.0"),
     .package(url: "https://github.com/pointfreeco/swift-dependencies", from: "1.10.0"),
     .package(url: "https://github.com/apple/swift-log", from: "1.6.4"),
-    .package(url: "https://github.com/indigo-ce/swift-file-logger", from: "0.9.2"),
+    .package(url: "https://github.com/indigo-stacks/swift-file-logger", from: "0.9.2"),
   ],
   targets: [
     // Targets are the basic building blocks of a package, defining a module or a test suite.
