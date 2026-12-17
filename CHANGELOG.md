@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.0.1 (2026-12-17)
+
+### Changed
+
+- Update the `swift-file-logger` dependency URL in `Package.swift` and `Package.resolved` from `indigo-ce` to `indigo-stacks`.
+
 ## 3.0.0 (2026-10-28)
 
 ### Breaking
